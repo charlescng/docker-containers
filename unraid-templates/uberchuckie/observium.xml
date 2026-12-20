@@ -16,7 +16,7 @@
   <Category>Network:Management</Category>
   <Beta>false</Beta>
   <WebUI>http://[IP]:[PORT:8668]/</WebUI>
-  <Icon>http://i.imgur.com/CGrAh79.png</Icon>
+  <Icon>https://raw.githubusercontent.com/charlescng/docker-containers/master/images/observium-icon.png</Icon>
   <DonateText>If you like using this image and would like to make a donation, please send your donation to a food bank in the city where I live in.</DonateText>
   <DonateLink>https://www.ottawafoodbank.ca/donate/</DonateLink>
   <Description>[h3]Observium[/h3]Observium is an autodiscovering network monitoring platform supporting a wide range of hardware platforms and operating systems.[br][br]&#xD;
